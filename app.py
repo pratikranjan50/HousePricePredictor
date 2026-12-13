@@ -32,7 +32,7 @@ def load_files():
 try:
     model, encoder, columns, lookup = load_files()
 except FileNotFoundError:
-    st.error("Model files not found. Please run `python house_price_beginner.py` first.")
+    st.error("Model files not found.")
     st.stop()
 
 
